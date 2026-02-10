@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  background: #0a2540;
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+}
+
+.hero h2 {
+  font-weight: normal;
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 15px auto;
+}
+
+.buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 16px;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.buttons a:hover {
+  background: #fff;
+  color: #0a2540;
+}
+
+/* SECTIONS */
+.section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.section h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #0a2540;
+  display: inline-block;
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  background: #e6ebf5;
+  margin: 6px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* PROJECT CARDS */
+.card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.card h4 {
+  margin-bottom: 8px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 8px;
+  color: #0a2540;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* CERTIFICATIONS */
+.certs {
+  list-style: none;
+}
+
+.certs li {
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 4px solid #0a2540;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a2540;
+  color: white;
+}
